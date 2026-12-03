@@ -313,7 +313,7 @@ siteNav.addEventListener("keydown", event => {
 const mobileNav = window.matchMedia("(max-width:640px)");
 mobileNav.addEventListener("change", () => setMenuOpen(false));
 
-const PRICES = [["Пробное занятие","бесплатно"],["Абонемент на месяц","2 500 ₽"]];
+const PRICES = [["Пробное занятие","бесплатно"],["Абонемент на месяц","3 000 ₽"]];
 document.getElementById("pr").innerHTML = PRICES.map(p=>`<div class="price"><span>${p[0]}</span><span>${p[1]}</span></div>`).join("");
 // Адрес приёмника заявок (Cloudflare Worker, см. папку «заявки»). Пока пусто: сайт работает в демо-режиме.
 const LEAD_ENDPOINT = "https://dance360-zayavki.sashasmeckoy2008.workers.dev";
